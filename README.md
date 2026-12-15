@@ -1,3 +1,4 @@
+<img width="1511" height="818" alt="Screenshot 2026-12-15 at 8 18 04 pm" src="https://github.com/user-attachments/assets/6b95e808-e7ae-47e6-ab9d-5d18a3ff488f" />
 ---
 title: BioKnot-Core Platform
 emoji: 🧬
